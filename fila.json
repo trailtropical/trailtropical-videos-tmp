@@ -1,1 +1,15 @@
-{"posts": []}
+{
+  "posts": [
+    {
+      "id": "depoimento-corredor-bariloche",
+      "quando": "2026-12-01T19:00:00-03:00",
+      "tag": "post-depoimento-corredor-bariloche",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-depoimento-corredor-bariloche/video.mp4",
+      "legenda": "86 km em 27 horas por causa de uma dor. três meses depois, 90 km em bariloche em 16h19 sem dor nenhuma\n\nele sentia uma fisgada na lateral da canela. passou por três ortopedistas e um fisio, ouviu que faltava fortalecimento e que talvez 80 km fosse muita coisa pra correr, fez exame que não mostrou nada e saiu com uma proposta de infiltração de 6 mil reais\n\na dor tava na canela, mas o quadril dele era muito travado. o trabalho foi quase todo de mobilidade, em casa, sem peso nenhum\n\nobrigado pelo vídeo e pela confiança, fiquei muito feliz de acompanhar essa prova\n\ncomenta \"aula\" aqui embaixo que eu te mando no direct uma aula que eu dei sobre como correr sem dor\n\n#trailrunning #corridadetrilha #ultramaratona #bariloche #dornacorrida #fisioterapiaesportiva",
+      "instagram": "reel",
+      "graduacao": "MANUAL",
+      "facebook": true,
+      "fb_agendado": true
+    }
+  ]
+}
