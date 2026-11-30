@@ -152,6 +152,12 @@ def destinos(post):
 
 def main():
     simular = "--simular" in sys.argv
+    if simular:
+        # só leitura: confere se o token funciona a partir do GitHub (não publica nada)
+        meta = Meta()
+        ig = meta.graph(meta.ig_id, fields="username")
+        pg = meta.graph(meta.page_id, fields="name")
+        log("token ok: @%s / página %s" % (ig.get("username"), pg.get("name")))
     fila = ler(ARQ_FILA, {"posts": []})
     estado = ler(ARQ_ESTADO, {})
     agora = datetime.now(timezone.utc)
