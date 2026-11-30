@@ -1,2 +1,9 @@
 # trailtropical-videos-tmp
-Arquivos temporários de publicação (cada vídeo fica aqui só alguns minutos e é apagado)
+
+Robô de publicação da Trail Tropical.
+
+- `fila.json`: posts aprovados, enviados pelo Mac (`publicar.py enviar-nuvem`).
+- `robo.py`: roda no GitHub Actions a cada 15 min e publica no Instagram o que já chegou na hora.
+- `estado.json`: o que já saiu (gravado pelo robô).
+
+Cada vídeo fica numa release `post-ID` só até ser publicado. Depois a release é apagada.

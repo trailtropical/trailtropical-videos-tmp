@@ -1,0 +1,41 @@
+name: publicar
+
+on:
+  schedule:
+    # a cada 15 min, fora do minuto 00 (a virada da hora é quando o GitHub mais atrasa)
+    - cron: "11,26,41,56 * * * *"
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "só mostrar o que publicaria (não publica)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: publicar o que está na hora
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: "17841465110729680"
+          FB_PAGE_ID: "428112713719399"
+          GRAPH_VERSION: v27.0
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "robo-publicador"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "${{ inputs.simular }}" = "true" ]; then
+            ROBO_SEM_COMMIT=1 python3 robo.py --simular
+          else
+            python3 robo.py
+          fi
