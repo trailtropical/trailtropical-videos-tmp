@@ -10,6 +10,17 @@
       "graduacao": "MANUAL",
       "facebook": true,
       "fb_agendado": true
+    },
+    {
+      "id": "anna-troup-trial",
+      "quando": "2026-11-30T19:45:00-03:00",
+      "tag": "post-anna-troup-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-anna-troup-trial/video.mp4",
+      "legenda": "em 2022 a anna troup quebrou o pé e passou dois anos e meio sem conseguir correr. em junho de 2025 ela ganhou a summer spine race, 430 km atravessando a inglaterra, em 84 horas. primeiro lugar geral, aos 55 anos\n\na volta dela começou com uma caminhada com as amigas em volta do mont blanc, sem relógio e sem pace. primeiro ela andou, depois correu, depois correu bastante\n\né bem aí que eu vejo a maioria dos corredores errar aqui na clínica. a dor melhora e a pessoa quer voltar no mesmo volume e no mesmo ritmo de antes da lesão. só que algumas partes do corpo meio que desligaram nesse tempo parado, e voltar direto pro que você fazia antes aumenta muito a chance da dor voltar ou aparecer em outro lugar\n\ncomenta \"aula\" aqui embaixo que eu te mando no direct uma aula que eu dei sobre como correr sem dor\n\n#trailrunning #corridadetrilha #ultramaratona #retornoacorrida #lesaonacorrida #fisioterapiaesportiva",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
