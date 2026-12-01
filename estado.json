@@ -10,5 +10,16 @@
       "publicado_em": "2026-12-01T15:47:15+00:00"
     },
     "release_apagada": true
+  },
+  "depoimento-corredor-bariloche": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "18111553112270781",
+        "link": "https://www.instagram.com/reel/DgaaajghlN3/"
+      },
+      "publicado_em": "2026-12-01T16:32:11+00:00"
+    }
   }
 }
