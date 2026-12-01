@@ -1,0 +1,10 @@
+name = "despertador-robo"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+account_id = "cbc89048379c85ecde50ac1a4495da92"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[observability]
+enabled = true
