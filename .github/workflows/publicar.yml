@@ -3,7 +3,7 @@ name: publicar
 on:
   schedule:
     # a cada 15 min, fora do minuto 00 (a virada da hora é quando o GitHub mais atrasa)
-    - cron: "11,26,41,56 * * * *"
+    - cron: "11-59/15 * * * *"
   workflow_dispatch:
     inputs:
       simular:
