@@ -22,5 +22,16 @@
       "publicado_em": "2026-12-01T16:32:11+00:00"
     },
     "release_apagada": true
+  },
+  "depoimento-corredor-teste-trial": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "18234069223331295",
+        "link": "https://www.instagram.com/reel/DgggFb5Msut/"
+      },
+      "publicado_em": "2026-12-04T01:16:40+00:00"
+    }
   }
 }
