@@ -70,5 +70,11 @@
       "publicado_em": "2026-12-04T16:04:18+00:00"
     },
     "release_apagada": true
+  },
+  "dor-joelho-reel": {
+    "instagram": {
+      "tentativas": 1,
+      "erro": "Instagram recusou o vídeo: Error: Media upload has failed with error code 2207085"
+    }
   }
 }
