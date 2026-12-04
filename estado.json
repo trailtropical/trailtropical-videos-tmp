@@ -34,5 +34,16 @@
       "publicado_em": "2026-12-04T01:16:40+00:00"
     },
     "release_apagada": true
+  },
+  "corpo-maquina-trial": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "18145748443622188",
+        "link": "https://www.instagram.com/reel/DgiFYWUA7op/"
+      },
+      "publicado_em": "2026-12-04T16:01:30+00:00"
+    }
   }
 }
