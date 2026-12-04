@@ -73,8 +73,13 @@
   },
   "dor-joelho-reel": {
     "instagram": {
-      "tentativas": 1,
-      "erro": "Instagram recusou o vídeo: Error: Media upload has failed with error code 2207085"
+      "tentativas": 2,
+      "ok": true,
+      "resultado": {
+        "id": "18115064369187488",
+        "link": "https://www.instagram.com/reel/DgiwUTqKwz1/"
+      },
+      "publicado_em": "2026-12-04T22:16:41+00:00"
     }
   }
 }
