@@ -109,6 +109,17 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "dor-joelho-reel",
+      "quando": "2026-12-04T19:00:00-03:00",
+      "tag": "post-dor-joelho-reel",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-dor-joelho-reel/video.mp4",
+      "legenda": "quando o joelho começa a doer depois da corrida a primeira coisa que a gente pensa é fortalecer o joelho\n\nsó que na maioria das vezes ele tá só sobrecarregado. tá fazendo o trabalho de outra parte que parou de ajudar, quase sempre o quadril. o quadril não absorve o impacto como deveria, o joelho assume e você termina a corrida normal\n\numa vez ou outra não tem problema. o problema é quando isso vira o novo padrão do seu corpo e ninguém percebe, aí o joelho segue segurando a carga dos dois até começar a doer\n\npor isso olhar só pro joelho costuma não resolver. tem que ver a sequência de movimento inteira e descobrir onde ela tá falhando\n\ngravei uma aula mostrando como identificar essas compensações no seu corpo e o que dá pra começar a fazer em casa mesmo. comenta \"aula\" aqui embaixo que eu te mando na DM\n\n#corrida #corridaderua #corredores #dornojoelho #treinodecorrida",
+      "instagram": "reel",
+      "graduacao": "MANUAL",
+      "facebook": true,
+      "fb_agendado": true
     }
   ]
 }
