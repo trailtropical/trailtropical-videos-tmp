@@ -98,6 +98,17 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "depoimento-corredor-teste-trial",
+      "quando": "2026-12-03T22:01:00-03:00",
+      "tag": "post-depoimento-corredor-teste-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-depoimento-corredor-teste-trial/video.mp4",
+      "legenda": "esse vídeo eu não pedi. um aluno gravou por conta própria e postou no próprio instagram depois de correr 90 km em bariloche, @liongarcia_f1\n\ntrês meses antes ele tinha feito 86 km em 27 horas por causa de uma fisgada na lateral da canela\n\nem bariloche foram 16h19, sem dor nenhuma\n\naté chegar em mim ele passou por três ortopedistas e um fisio. ouviu que faltava fortalecimento e que talvez 80 km fosse muita coisa pra correr, fez exame que não mostrou nada e saiu com uma proposta de infiltração de 6 mil reais\n\na dor tava na canela, mas segundo a nossa avaliação o quadril dele era muito travado. o trabalho foi quase todo de mobilidade, ativação e propriocepção, em casa, sem peso nenhum\n\nobrigado pelo vídeo e pela confiança. fiquei muito feliz de acompanhar essa prova\n\ncomenta \"aula\" aqui embaixo que eu te mando no direct uma aula que eu dei sobre como correr sem dor\n\n#corridadetrilha #ultramaratona #bariloche #dornacorrida #fisioterapiaesportiva",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
