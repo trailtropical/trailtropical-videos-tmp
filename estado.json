@@ -82,5 +82,16 @@
       "publicado_em": "2026-12-04T22:16:41+00:00"
     },
     "release_apagada": true
+  },
+  "saltos-quadrado-trial": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "17921370105547971",
+        "link": "https://www.instagram.com/reel/DgkqKzBTf7E/"
+      },
+      "publicado_em": "2026-12-05T16:01:41+00:00"
+    }
   }
 }
