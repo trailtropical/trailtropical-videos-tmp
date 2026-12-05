@@ -94,5 +94,16 @@
       "publicado_em": "2026-12-05T16:01:41+00:00"
     },
     "release_apagada": true
+  },
+  "saltos-quadrado-v1": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "18080342471606281",
+        "link": "https://www.instagram.com/reel/DgkqZGmu1Dh/"
+      },
+      "publicado_em": "2026-12-05T16:03:46+00:00"
+    }
   }
 }
