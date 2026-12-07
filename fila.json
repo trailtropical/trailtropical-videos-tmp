@@ -153,6 +153,39 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "no-pain-trial",
+      "quando": "2026-12-11T13:00:00-03:00",
+      "tag": "post-no-pain-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-no-pain-trial/video.mp4",
+      "legenda": "ah mas eu já corro com essa dor há meses. ouço isso de quase todo corredor que chega lesionado na clínica\n\na gente aprendeu a ignorar dor por causa de uma frase, no pain no gain. e ela mistura duas coisas bem diferentes\n\npulmão queimando no tiro e perna pesada no fim do longão é esforço, passa quando você para. dor que aparece sempre no mesmo lugar, some quando esquenta e volta quando esfria é aviso\n\nna maioria das vezes o lugar que dói tá sobrecarregado fazendo um trabalho que outra parte do corpo deixou pra ele. quanto mais você corre com dor mais o corpo se acostuma a compensar\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #corredor #nopainnogain #lesaonacorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "no-pain-v1",
+      "quando": "2026-12-11T14:30:00-03:00",
+      "tag": "post-no-pain-v1",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-no-pain-v1/video.mp4",
+      "legenda": "se a sua dor some depois de 10 minutos correndo tenho uma notícia meio chata. ela não foi embora, só ficou mais fácil de ignorar\n\ne ignorar dor a gente aprendeu com o no pain no gain, uma frase que coloca esforço e aviso no mesmo saco\n\nesforço é o pulmão queimando no tiro, a perna pesada no fim do longão. você para e passa. aviso é aquela dor que volta sempre no mesmo lugar e some quando o corpo esquenta\n\nquase sempre esse lugar tá sobrecarregado porque outra parte parou de fazer o trabalho dela, e correr por cima só acostuma o corpo a compensar\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corredores #dornacorrida #nopainnogain #fisioterapiaesportiva",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "no-pain-v2",
+      "quando": "2026-12-11T16:00:00-03:00",
+      "tag": "post-no-pain-v2",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-no-pain-v2/video.mp4",
+      "legenda": "tomar anti-inflamatório pra conseguir treinar é tipo tirar a pilha do alarme de fumaça porque o barulho tá incomodando. o apito para e a fumaça continua lá\n\nmuito disso vem do no pain no gain, que joga no mesmo saco duas coisas bem diferentes. perna pesada no fim do longão e pulmão queimando no tiro é esforço, passa quando você para. dor no mesmo lugar toda vez, que some quando esquenta e volta quando esfria, é aviso\n\nna maioria das vezes o lugar que dói tá sobrecarregado fazendo um trabalho que outra parte deixou pra ele\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #corredor #antiinflamatorio #lesaonacorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
