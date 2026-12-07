@@ -120,6 +120,39 @@
       "graduacao": "MANUAL",
       "facebook": true,
       "fb_agendado": true
+    },
+    {
+      "id": "357-vezes-trial",
+      "quando": "2026-12-09T13:00:00-03:00",
+      "tag": "post-357-vezes-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-357-vezes-trial/video.mp4",
+      "legenda": "já respondi umas 357 vezes no direct a mesma pergunta. posso continuar correndo com essa dor?\n\nminha resposta sempre começa com outras perguntas. a dor muda o jeito que você corre, tipo mancando ou protegendo um lado? ela piora a cada quilômetro? no dia seguinte descendo a escada ela ainda tá lá?\n\nse respondeu sim pra alguma, hoje fica sem correr\n\nmas parar só resolve a dor de hoje. você descansa, a dor some, volta animado e ela aparece de novo no mesmo lugar. na maioria das vezes a região que dói tá trabalhando mais do que devia porque outra parte do corpo parou de fazer a dela\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #corredor #lesaonacorrida #fisioterapiaesportiva",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "357-vezes-v1",
+      "quando": "2026-12-09T14:30:00-03:00",
+      "tag": "post-357-vezes-v1",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-357-vezes-v1/video.mp4",
+      "legenda": "todo dia chega no meu direct alguém perguntando se pode continuar correndo com dor. e a resposta quase nunca é a que a pessoa queria ouvir\n\nantes do sim ou não eu devolvo com três perguntas. a dor muda seu jeito de correr? vai piorando com os km? e no outro dia, na escada, ainda dói?\n\nqualquer sim ali e o treino de hoje fica pra outro dia\n\no chato é que descansar tira a dor e deixa o motivo. você volta e em duas semanas ela tá de novo no mesmo lugar, porque quase sempre quem dói tá carregando o trabalho de outra parte do corpo que parou de ajudar\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #dornacorrida #corredores #fisioterapia",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "357-vezes-v2",
+      "quando": "2026-12-09T16:00:00-03:00",
+      "tag": "post-357-vezes-v2",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-357-vezes-v2/video.mp4",
+      "legenda": "posso continuar correndo com essa dor?\n\nde longe a pergunta que mais recebo, e todo mundo espera um sim ou um não\n\neu prefiro te fazer três perguntas antes. sua passada muda por causa da dor, mancando ou poupando um lado? ela aumenta conforme os km passam? no dia seguinte descendo escada ainda incomoda?\n\nse alguma foi sim, hoje é dia de descanso\n\nsó que o descanso cuida da dor de hoje e a causa fica lá. geralmente a região que dói tá sobrecarregada porque outra parte do corpo deixou de fazer o trabalho dela, aí a dor volta no mesmo lugar assim que você retoma\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corredor #corridaderua #lesaonacorrida #treinodecorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
