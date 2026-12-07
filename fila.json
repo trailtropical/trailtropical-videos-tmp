@@ -186,6 +186,39 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "canela-trial",
+      "quando": "2026-12-08T13:00:00-03:00",
+      "tag": "post-canela-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-canela-trial/video.mp4",
+      "legenda": "se a sua canela começa a doer depois de 3 km, o problema pode não estar nela\n\na dor fica na borda de dentro da tíbia. a cada passo a panturrilha puxa esse osso, e ele vai acumulando pequenas lesões. reforçar com peso, parar de correr ou comprar um tênis mais amortecido até alivia, mas a dor volta porque nada disso muda quem tá sendo sobrecarregado\n\nquem deveria amortecer o pouso é o tornozelo dobrando e o arco do pé cedendo. com o tornozelo duro o impacto vai direto pro osso\n\no que eu passo pros meus alunos: mobilidade do tornozelo na parede, pouso num pé só, ativação antes de correr e força em cadeia no degrau. 20 minutos, 3x por semana, em casa\n\ncomenta \"aula\" se você quer aprender mais sobre como correr sem dor\n\n#corrida #corridaderua #canelite #trailrunning #treinodecorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "canela-v1",
+      "quando": "2026-12-08T14:30:00-03:00",
+      "tag": "post-canela-v1",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-canela-v1/video.mp4",
+      "legenda": "3 km e a canela já tá doendo? aí você aguenta firme, termina o treino mancando e torce pra amanhã passar\n\nessa dor aparece na borda de dentro da tíbia. a panturrilha puxa o osso a cada passo e ele vai juntando pequenas lesões até começar a doer de verdade\n\ndescanso e tênis novo aliviam por um tempo. só que quando você volta a correr o osso continua levando o impacto que devia ficar com o tornozelo e com o arco do pé\n\ndá pra treinar isso em casa, uns 20 minutos 3x por semana: mobilidade do tornozelo na parede, pouso num pé só e força no degrau\n\ncomenta \"aula\" se você quer aprender mais sobre como correr sem dor\n\n#corrida #corridaderua #canelite #dornacanela #corredores",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "canela-v2",
+      "quando": "2026-12-08T16:00:00-03:00",
+      "tag": "post-canela-v2",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-canela-v2/video.mp4",
+      "legenda": "dói na canela mas a falha tá no tornozelo\n\nno pouso quem devia segurar o impacto é o tornozelo dobrando e o arco do pé cedendo. quando o tornozelo tá duro esse impacto sobe direto pra tíbia, e a panturrilha ainda puxa o osso a cada passo\n\npor isso parar de correr ou trocar de tênis costuma não resolver. a dor some no descanso e volta no primeiro treino mais longo\n\no que eu faço com meus alunos é mobilidade do tornozelo na parede, pouso num pé só, ativação antes de correr e força em cadeia no degrau. 20 minutos em casa, 3x por semana\n\ncomenta \"aula\" se você quer aprender mais sobre como correr sem dor\n\n#corrida #canelite #tornozelo #corridaderua #fisioterapiaesportiva",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
