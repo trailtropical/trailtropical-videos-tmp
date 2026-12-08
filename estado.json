@@ -130,5 +130,16 @@
       "publicado_em": "2026-12-05T16:07:06+00:00"
     },
     "release_apagada": true
+  },
+  "canela-trial": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "18114888602191388",
+        "link": "https://www.instagram.com/reel/DgsYjT7yAtD/"
+      },
+      "publicado_em": "2026-12-08T16:01:41+00:00"
+    }
   }
 }
