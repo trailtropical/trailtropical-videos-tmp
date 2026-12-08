@@ -154,5 +154,16 @@
       "publicado_em": "2026-12-08T17:31:44+00:00"
     },
     "release_apagada": true
+  },
+  "canela-v2": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "17919733575480767",
+        "link": "https://www.instagram.com/reel/DgstK_7NAmz/"
+      },
+      "publicado_em": "2026-12-08T19:01:43+00:00"
+    }
   }
 }
