@@ -285,6 +285,39 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "quiz-trial",
+      "quando": "2026-12-18T13:00:00-03:00",
+      "tag": "post-quiz-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-quiz-trial/video.mp4",
+      "legenda": "se o seu joelho dói quando você corre, onde você acha que tá o problema? joelho, quadril ou pé? responde antes de ver o vídeo\n\nquase todo mundo fala joelho. só que na maioria das vezes ele tá só pagando a conta, quando o quadril não segura a perna o joelho vai pra dentro a cada passada\n\nno vídeo tem mais duas, a canelite e a dor do lado de fora do joelho. em nenhuma das três o problema tava onde doía\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #dornojoelho #corredor #fisioterapiaesportiva",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "quiz-v1",
+      "quando": "2026-12-18T14:30:00-03:00",
+      "tag": "post-quiz-v1",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-quiz-v1/video.mp4",
+      "legenda": "três perguntas de corredor pra corredor. quero ver quantas você acerta\n\njoelho doendo quando corre, canelite na parte de dentro da canela e dor do lado de fora do joelho na banda iliotibial. pra cada uma, onde você olharia primeiro?\n\nas respostas tão no vídeo e a dica é que a dor costuma aparecer onde o corpo compensa, nem sempre onde ele falha. por isso gelo no joelho não resolve um quadril que não tá estabilizando\n\nescreve aí nos comentários quantas você acertou\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #quiz #corridaderua #canelite #corredores",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "quiz-v2",
+      "quando": "2026-12-18T16:00:00-03:00",
+      "tag": "post-quiz-v2",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-quiz-v2/video.mp4",
+      "legenda": "quase todo corredor erra essas três perguntas. vamos ver se você é a exceção\n\na primeira é a mais clássica, dor no joelho correndo. a segunda é a canelite. a terceira é aquela dor do lado de fora do joelho que todo mundo chama de banda\n\nem nenhuma das três o problema tava onde doía. o tornozelo duro joga o tranco na canela, o quadril que não estabiliza tensiona a banda e sobrecarrega o joelho\n\nconta aí quantas você acertou\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #lesaonacorrida #corredor #fisioterapia",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
