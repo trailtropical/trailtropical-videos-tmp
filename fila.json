@@ -219,6 +219,39 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "sao-silvestre-trial",
+      "quando": "2026-12-14T13:00:00-03:00",
+      "tag": "post-sao-silvestre-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-sao-silvestre-trial/video.mp4",
+      "legenda": "vai correr a são silvestre? faz esse teste hoje, leva menos de um minuto e pode te poupar uma dor no dia 31\n\ndeita de barriga pra cima, joelho dobrado e pé no chão. estica uma perna, sobe o quadril e fica apoiado só no outro pé. segura e conta quanto tempo aguenta, depois troca de perna\n\nrepara se um lado aguentou bem menos, se o quadril caiu ou girou e onde você sentiu. se queimou mais atrás da coxa ou na lombar do que no glúteo tem outra parte fazendo o trabalho dele\n\ncorrida é esporte de um pé só e vão ser 15 km assim. se deu diferença não sai fazendo mil exercícios agora, a 3 semanas da prova o melhor é entender o que o corpo tá compensando e corrigir com calma\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#saosilvestre #corrida #corridaderua #corredor #fisioterapiaesportiva",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "sao-silvestre-v1",
+      "quando": "2026-12-14T14:30:00-03:00",
+      "tag": "post-sao-silvestre-v1",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-sao-silvestre-v1/video.mp4",
+      "legenda": "correr a são silvestre num pé só. parece exagero mas a corrida inteira é isso, um apoio de cada vez por 15 km\n\npra muita gente vai ser a maior distância que já correu, então antes faz esse teste comigo. deitado, joelho dobrado, estica uma perna e sobe o quadril apoiado só no outro pé. segura o máximo que der e depois troca\n\ntrês coisas pra olhar. um lado aguentou menos? o quadril caiu ou girou? sentiu mais no posterior da coxa ou na lombar do que no bumbum?\n\nquando um lado não segura o outro compensa, e a dor costuma aparecer justo no lado que parecia bom\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#saosilvestre #corridaderua #corrida #treinodecorrida #corredores",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "sao-silvestre-v2",
+      "quando": "2026-12-14T16:00:00-03:00",
+      "tag": "post-sao-silvestre-v2",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-sao-silvestre-v2/video.mp4",
+      "legenda": "faltam 3 semanas pra são silvestre e tem uma coisa que vale fazer antes dos 15 km\n\num teste de um minuto. deita, joelho dobrado, estica uma perna e sobe o quadril num pé só. conta quanto tempo você segura lá em cima e repete do outro lado\n\nse um lado aguentou bem menos, se o quadril caiu, ou se o que queimou foi a lombar e a parte de trás da coxa em vez do glúteo, tem compensação aí. e em 15 km ela aparece\n\nagora não é hora de inventar mil exercícios. dá pra entender o que tá compensando e começar a corrigir com calma até o dia 31\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#saosilvestre #corrida #corridaderua #lesaonacorrida #fisioterapia",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
