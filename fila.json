@@ -252,6 +252,39 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "treino-que-machuca-trial",
+      "quando": "2026-12-16T13:00:00-03:00",
+      "tag": "post-treino-que-machuca-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-treino-que-machuca-trial/video.mp4",
+      "legenda": "não é a quilometragem da semana que te machuca. um estudo com 5 mil corredores aponta pro tamanho de um treino só\n\nacompanharam esses corredores amadores pelo relógio por um ano e meio. quando um treino passava 10% do maior treino do mês anterior a lesão ficou 64% mais frequente. aumentar o volume da semana aos poucos não teve relação clara\n\nna prática, se seu maior treino em novembro foi um longão de 20 km, correr mais de 22 em dezembro já te coloca nesse grupo\n\ne por que um treino só faz estrago? dentro do que o corpo aguenta uma parte cobre a outra. passou disso, quem tava cobrindo chega no limite e dói, muitas vezes longe de onde tá o problema\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #corredor #lesaonacorrida #treinodecorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "treino-que-machuca-v1",
+      "quando": "2026-12-16T14:30:00-03:00",
+      "tag": "post-treino-que-machuca-v1",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-treino-que-machuca-v1/video.mp4",
+      "legenda": "aquele clássico, você esticou o longão do fim de semana com os amigos e correu mais que o planejado. pode ter sido isso\n\ntem estudo mostrando. mais de 5 mil corredores acompanhados pelo relógio, cada treino comparado com o maior do mês anterior. passou 10% desse maior treino e a chance de lesão subiu 64%\n\nagora o volume da semana subindo aos poucos não mostrou relação clara. o perigo tava no dia, no longão esticado porque você tava se sentindo bem\n\ncuida do seu maior treino, não só da soma da semana. e vale descobrir o que o corpo tá compensando antes de pedir mais dele\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #longao #corridaderua #corredores #lesaonacorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "treino-que-machuca-v2",
+      "quando": "2026-12-16T16:00:00-03:00",
+      "tag": "post-treino-que-machuca-v2",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-treino-que-machuca-v2/video.mp4",
+      "legenda": "aumentar no máximo 10% de volume de uma semana pra outra pode não te proteger de nada\n\num estudo grande olhou isso de outro jeito. em vez da semana, comparou cada treino com o maior treino do mês anterior em mais de 5 mil corredores. quando passava 10% desse maior treino a lesão ficou 64% mais frequente\n\nentão o longão de 20 km de novembro virando 23 em dezembro pesa mais do que a semana ter crescido um pouco\n\nenquanto você tá dentro do que o corpo tolera as compensações dão conta. quando passa disso a parte que tava cobrindo outra chega no fim e é ali que dói\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #treinodecorrida #corredor #fisioterapiaesportiva",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
