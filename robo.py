@@ -118,12 +118,41 @@ class Meta:
             if time.time() - inicio > 20 * 60:
                 raise ErroMeta("Instagram demorou mais de 20 min processando (contêiner %s)" % cid)
             time.sleep(15)
-        mid = self.graph("%s/media_publish" % self.ig_id, "POST", creation_id=cid)["id"]
+        inicio_pub = datetime.now(timezone.utc)
+        try:
+            mid = self.graph("%s/media_publish" % self.ig_id, "POST", creation_id=cid)["id"]
+        except ErroMeta as e:
+            # 09/12/2026: o media_publish devolveu HTTP 500 mas o reel SAIU, e a nova tentativa duplicou o post.
+            # Antes de dar como erro, espera um pouco e confere no perfil se ele apareceu.
+            log("  media_publish deu erro (%s); conferindo se o reel saiu mesmo assim..." % e)
+            for _ in range(4):
+                time.sleep(20)
+                achado = self.ja_publicado(post, inicio_pub - timedelta(minutes=2))
+                if achado:
+                    log("  o reel saiu apesar do erro")
+                    return achado
+            raise
         try:
             link = self.graph(mid, fields="permalink").get("permalink")
         except ErroMeta:
             link = None
         return {"id": mid, "link": link}
+
+    def ja_publicado(self, post, desde):
+        """Procura no perfil um reel com a mesma legenda publicado depois de `desde` (evita post duplicado)."""
+        def norm(t):
+            return " ".join((t or "").split())[:200]
+        alvo = norm(post["legenda"])
+        try:
+            midias = self.graph("%s/media" % self.ig_id, fields="id,timestamp,permalink,caption", limit=15).get("data", [])
+        except ErroMeta as e:
+            log("  não consegui conferir o perfil: %s" % e)
+            raise
+        for m in midias:
+            quando = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+            if quando >= desde and norm(m.get("caption")) == alvo:
+                return {"id": m["id"], "link": m.get("permalink")}
+        return None
 
     def facebook(self, post):
         r = self.graph("%s/videos" % self.page_id, "POST", file_url=post["video_url"],
@@ -193,6 +222,21 @@ def main():
                 log("[simulação] %s → %s às %s" % (post["id"], destino, post["quando"]))
                 continue
             meta = meta or Meta()
+            if destino == "instagram" and r.get("tentativas", 0) > 0:
+                # nova tentativa: antes confere se a anterior não publicou mesmo tendo dado erro
+                try:
+                    achado = meta.ja_publicado(post, quando - ADIANTAR)
+                except ErroMeta:
+                    falhas += 1
+                    continue
+                if achado:
+                    r.update(ok=True, resultado=achado, publicado_em=datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                             obs="já estava no perfil; a tentativa anterior deu erro mas publicou")
+                    r.pop("erro", None)
+                    log("%s → instagram: já estava publicado (%s), não repito" % (post["id"], achado["link"]))
+                    salvar(ARQ_ESTADO, estado)
+                    commit("%s instagram: ok (já estava no perfil)" % post["id"])
+                    continue
             r["tentativas"] = r.get("tentativas", 0) + 1
             log("%s → %s (tentativa %d)" % (post["id"], destino, r["tentativas"]))
             try:
