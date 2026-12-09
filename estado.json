@@ -178,5 +178,16 @@
       "publicado_em": "2026-12-09T16:16:43+00:00"
     },
     "release_apagada": true
+  },
+  "357-vezes-v1": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "18121897145004172",
+        "link": "https://www.instagram.com/reel/DgvHqOdhhZX/"
+      },
+      "publicado_em": "2026-12-09T17:31:28+00:00"
+    }
   }
 }
