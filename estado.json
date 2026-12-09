@@ -169,8 +169,13 @@
   },
   "357-vezes-trial": {
     "instagram": {
-      "tentativas": 1,
-      "erro": "HTTP 500: An unexpected error has occurred. Please retry your request later. (código 2)"
+      "tentativas": 2,
+      "ok": true,
+      "resultado": {
+        "id": "17978368794187200",
+        "link": "https://www.instagram.com/reel/Dgu_DvpPQWk/"
+      },
+      "publicado_em": "2026-12-09T16:16:43+00:00"
     }
   }
 }
