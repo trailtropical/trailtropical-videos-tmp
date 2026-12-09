@@ -166,5 +166,11 @@
       "publicado_em": "2026-12-08T19:01:43+00:00"
     },
     "release_apagada": true
+  },
+  "357-vezes-trial": {
+    "instagram": {
+      "tentativas": 1,
+      "erro": "HTTP 500: An unexpected error has occurred. Please retry your request later. (código 2)"
+    }
   }
 }
