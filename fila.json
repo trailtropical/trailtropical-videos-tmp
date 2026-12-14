@@ -318,6 +318,17 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "corpo-pronto-animacao",
+      "quando": "2026-12-16T19:00:00-03:00",
+      "tag": "post-corpo-pronto-animacao",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-corpo-pronto-animacao/video.mp4",
+      "legenda": "o primeiro quilômetro parece que você pegou o corpo de outra pessoa emprestado. pesado, duro, sem fôlego\n\ncada parte do corpo acorda num tempo diferente. o coração dispara primeiro, o músculo ainda não sabe usar o oxigênio que chega, a articulação tá rígida e o cérebro manda o sinal atrasado\n\ntrotar 10 minutos devagar resolve boa parte disso. só que se o glúteo e o pé já tavam desligados ontem, hoje eles continuam desligados, só que quentes, e o joelho e a canela seguram o trabalho deles desde o primeiro passo\n\npor isso eu passo pros meus alunos 5 minutos na sala antes de sair: equilíbrio num pé só, aviãozinho e saltinhos curtos no lugar, quase sem barulho. depois os primeiros minutos num trote leve\n\ncomenta \"aula\" aqui embaixo que eu te mando no direct uma aula que eu dei sobre como correr sem dor\n\n#corrida #corridaderua #aquecimento #trailrunning #fisioterapiaesportiva",
+      "instagram": "reel",
+      "graduacao": "MANUAL",
+      "facebook": true,
+      "fb_agendado": true
     }
   ]
 }
