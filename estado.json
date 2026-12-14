@@ -238,5 +238,16 @@
       "publicado_em": "2026-12-11T19:01:28+00:00"
     },
     "release_apagada": true
+  },
+  "sao-silvestre-trial": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "18072758132619650",
+        "link": "https://www.instagram.com/reel/Dg71Ug3hDP7/"
+      },
+      "publicado_em": "2026-12-14T16:01:29+00:00"
+    }
   }
 }
