@@ -346,5 +346,16 @@
       "publicado_em": "2026-12-18T17:31:48+00:00"
     },
     "release_apagada": true
+  },
+  "quiz-v2": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "17894579997468322",
+        "link": "https://www.instagram.com/reel/DhGdHF_IIa6/"
+      },
+      "publicado_em": "2026-12-18T19:01:47+00:00"
+    }
   }
 }
