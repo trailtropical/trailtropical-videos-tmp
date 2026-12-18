@@ -322,5 +322,16 @@
       "publicado_em": "2026-12-16T22:01:34+00:00"
     },
     "release_apagada": true
+  },
+  "quiz-trial": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "18130997524936388",
+        "link": "https://www.instagram.com/reel/DhGIiL9hAyE/"
+      },
+      "publicado_em": "2026-12-18T16:02:19+00:00"
+    }
   }
 }
