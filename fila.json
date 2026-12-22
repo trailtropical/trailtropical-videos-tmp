@@ -351,6 +351,17 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "volta-das-festas-animacao",
+      "quando": "2026-12-24T11:00:00-03:00",
+      "tag": "post-volta-das-festas-animacao",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-volta-das-festas-animacao/video.mp4",
+      "legenda": "duas semanas sem correr nas festas e no dia 2 de janeiro você volta exatamente de onde parou. aí lá pela segunda semana alguma coisa começa a doer\n\nnessa pausa o corpo ficou sentado na ceia, no sofá, no carro pegando estrada. o fôlego até aguenta o longão da planilha, só que o glúteo e o pé ainda tão meio desligados e o joelho e o tendão de aquiles acabam fazendo o trabalho deles\n\ncomenta \"aula\" aqui embaixo que eu te mando no direct uma aula que eu dei sobre como correr sem dor\n\n#corrida #corridaderua #voltaaostreinos #trailrunning #fisioterapiaesportiva",
+      "instagram": "reel",
+      "graduacao": "MANUAL",
+      "facebook": true,
+      "fb_agendado": true
     }
   ]
 }
