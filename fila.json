@@ -362,6 +362,39 @@
       "graduacao": "MANUAL",
       "facebook": true,
       "fb_agendado": true
+    },
+    {
+      "id": "corre-ha-anos-trial",
+      "quando": "2026-12-28T13:00:00-03:00",
+      "tag": "post-corre-ha-anos-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-corre-ha-anos-trial/video.mp4",
+      "legenda": "\"ah, mas eu já corro há anos, lesão é coisa de iniciante\"\n\num estudo aqui do Brasil, da Universidade do Estado de Santa Catarina, perguntou pra corredores de rua sobre treino e lesão. quase metade já tinha se machucado correndo, e os lesionados eram em média mais velhos e corriam havia mais tempo\n\nisso não quer dizer que correr por anos machuca. mostra que o tempo de corrida sozinho não te protege. a experiência te ensina a dosar o ritmo e a correr uma prova, mas não desliga uma compensação que o corpo vem fazendo há anos\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #corredor #lesaonacorrida #treinodecorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "corre-ha-anos-v1",
+      "quando": "2026-12-28T14:30:00-03:00",
+      "tag": "post-corre-ha-anos-v1",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-corre-ha-anos-v1/video.mp4",
+      "legenda": "um estudo com corredores brasileiros encontrou uma coisa que pega muita gente de surpresa: quem mais se machucava não era o iniciante\n\nos pesquisadores da Universidade do Estado de Santa Catarina perguntaram sobre treino e lesão. quase metade já tinha se machucado, e quem se machucou era em média mais velho e corria havia mais tempo\n\no corpo compensa em silêncio por meses, às vezes anos. com os anos vem mais volume e mais prova, e quem tava cobrindo aquela compensação chega no limite\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #corredor #lesaonacorrida #treinodecorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "corre-ha-anos-v2",
+      "quando": "2026-12-28T16:00:00-03:00",
+      "tag": "post-corre-ha-anos-v2",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-corre-ha-anos-v2/video.mp4",
+      "legenda": "você tratou a canelite e ela passou. meses depois aparece uma dor no tendão. se você acha que foi azar, presta atenção\n\nquando o quadril para de estabilizar a perna o corpo dá um jeito e outra parte assume esse trabalho. com o volume subindo ao longo dos anos essa parte chega no limite, e a dor vai mudando de lugar: canela, depois joelho, depois quadril\n\no Cláudio, aluno nosso, vivia isso. a cada aumento de treino aparecia uma dor nova. duas semanas depois de começar ele voltou a treinar com consistência\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #canelite #tendinite #corredor #lesaonacorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
