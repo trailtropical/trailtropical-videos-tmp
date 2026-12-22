@@ -395,6 +395,39 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "esporao-trial",
+      "quando": "2027-01-05T13:00:00-03:00",
+      "tag": "post-esporao-trial",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-esporao-trial/video.mp4",
+      "legenda": "levanta da cama, põe o pé no chão e parece que pisou num prego. dez minutos depois melhora\n\nessa dor na sola do pé perto do calcanhar é muito comum em quem corre e quase sempre leva a culpa o esporão. só que tem gente com esporão grande no raio-x que não sente nada\n\npalmilha, gelo e alongamento de panturrilha às vezes aliviam. aí você volta a correr e a dor volta junto, porque tudo isso cuida só do lugar que dói\n\na cada passada o impacto devia ser dividido com tornozelo, joelho e quadril. se um deles não faz a parte dele, o pé segura o tranco sozinho milhares de vezes num treino\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corredor #fasciteplantar #esporao #dornope",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "esporao-v1",
+      "quando": "2027-01-05T14:30:00-03:00",
+      "tag": "post-esporao-v1",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-esporao-v1/video.mp4",
+      "legenda": "por que a dor no pé é pior logo de manhã, antes de você correr um metro?\n\né aquela dor na sola, perto do calcanhar, que pega nos primeiros passos e melhora quando o pé esquenta. muita gente põe a culpa no esporão, só que o esporão do raio-x nem sempre explica a dor\n\no pé muitas vezes tá recebendo um trabalho que não era só dele. tornozelo duro que não dobra o quanto devia, quadril que não estabiliza a perna, e o impacto vai parar no calcanhar\n\no Juliano, aluno nosso, zerou a dor no pé só com a ativação antes do treino\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #fasciteplantar #esporao #dornocalcanhar",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
+    },
+    {
+      "id": "esporao-v2",
+      "quando": "2027-01-05T16:00:00-03:00",
+      "tag": "post-esporao-v2",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-esporao-v2/video.mp4",
+      "legenda": "fez o raio-x, apareceu o esporão e pronto, achou o culpado. será?\n\ntem muita gente com esporão grande que não sente nada. e quem sente costuma tentar palmilha, gelo, remédio e alongamento, alivia um tempo e a dor volta quando aumenta o treino\n\no que esses tratamentos têm em comum é cuidar do lugar que dói. o problema costuma estar em quem deveria dividir o impacto com o pé e não tá dividindo\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corredor #esporao #fasciteplantar #lesaonacorrida",
+      "instagram": "trial",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
