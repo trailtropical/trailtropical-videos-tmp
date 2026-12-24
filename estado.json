@@ -382,5 +382,16 @@
       "publicado_em": "2026-12-23T20:01:13+00:00"
     },
     "release_apagada": true
+  },
+  "volta-das-festas-animacao": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "17896971147457160",
+        "link": "https://www.instagram.com/reel/DhVXk2nNBgp/"
+      },
+      "publicado_em": "2026-12-24T14:02:35+00:00"
+    }
   }
 }
