@@ -394,5 +394,16 @@
       "publicado_em": "2026-12-24T14:02:35+00:00"
     },
     "release_apagada": true
+  },
+  "corre-ha-anos-trial": {
+    "instagram": {
+      "tentativas": 1,
+      "ok": true,
+      "resultado": {
+        "id": "18422332894092117",
+        "link": "https://www.instagram.com/reel/Dhf4ioHOLJA/"
+      },
+      "publicado_em": "2026-12-28T16:02:15+00:00"
+    }
   }
 }
