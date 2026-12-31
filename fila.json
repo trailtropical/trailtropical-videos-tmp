@@ -428,6 +428,17 @@
       "graduacao": "MANUAL",
       "facebook": false,
       "fb_agendado": false
+    },
+    {
+      "id": "corre-ha-anos-perfil",
+      "quando": "2026-12-31T17:00:00-03:00",
+      "tag": "post-corre-ha-anos-perfil",
+      "video_url": "https://github.com/trailtropical/trailtropical-videos-tmp/releases/download/post-corre-ha-anos-perfil/video.mp4",
+      "legenda": "um estudo com corredores brasileiros encontrou uma coisa que pega muita gente de surpresa: quem mais se machucava não era o iniciante\n\nos pesquisadores da Universidade do Estado de Santa Catarina perguntaram sobre treino e lesão. quase metade já tinha se machucado, e quem se machucou era em média mais velho e corria havia mais tempo\n\no corpo compensa em silêncio por meses, às vezes anos. com os anos vem mais volume e mais prova, e quem tava cobrindo aquela compensação chega no limite\n\ncomenta \"aula\" aqui embaixo que eu te mando na DM uma aula que dei sobre esse assunto\n\n#corrida #corridaderua #corredor #lesaonacorrida #treinodecorrida",
+      "instagram": "reel",
+      "graduacao": "MANUAL",
+      "facebook": false,
+      "fb_agendado": false
     }
   ]
 }
